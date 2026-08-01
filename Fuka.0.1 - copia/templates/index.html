@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MediaServer</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/reset.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/variables.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/layout.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/navbar.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/hero.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/cards.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/modal.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/player.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/animations.css') }}">
+
+</head>
+
+<body>
+
+    <!-- ====================== -->
+    <!-- NAVBAR                 -->
+    <!-- ====================== -->
+
+    <header id="navbar">
+
+        <div class="logo">
+
+            MediaServer
+
+        </div>
+
+        <nav>
+
+            <a href="#">Inicio</a>
+
+            <a href="#">Biblioteca</a>
+
+            <a href="#">Series</a>
+
+            <a href="#">Películas</a>
+
+        </nav>
+
+        <div class="navbar-right">
+
+            <input
+                id="searchBox"
+                type="text"
+                placeholder="Buscar">
+
+            <button id="btnConfig">
+
+                ⚙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ====================== -->
+    <!-- HERO                   -->
+    <!-- ====================== -->
+
+    <section id="hero">
+
+        <div class="hero-overlay">
+
+            <div class="hero-info">
+
+                <h1 id="heroTitle">
+
+                    Bienvenido
+
+                </h1>
+
+                <p id="heroDescription">
+
+                    Tu biblioteca multimedia personal.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button id="playHero">
+
+                        ▶ Reproducir
+
+                    </button>
+
+                    <button id="infoHero">
+
+                        Más información
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ====================== -->
+    <!-- BIBLIOTECA             -->
+    <!-- ====================== -->
+
+    <main id="library">
+
+        <!--
+            JavaScript insertará aquí:
+
+            Acción
+
+            ███ ███ ███ ███
+
+            Drama
+
+            ███ ███ ███ ███
+
+            etc.
+        -->
+
+    </main>
+
+    <div id="library2">
+
+        <section id="detailsPage" class="hidden">
+
+            <button id="backButton">
+
+                ← Volver
+
+            </button>
+
+            <div id="detailsBanner"></div>
+
+            <div id="detailsContent"></div>
+
+        </section>
+
+    </div>
+
+
+
+    <!-- ====================== -->
+    <!-- MODAL                  -->
+    <!-- ====================== -->
+
+    <div id="modalBackground">
+
+        <div id="modal">
+
+            <button id="closeModal">
+
+                ✕
+
+            </button>
+
+            <div id="modalContent">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ====================== -->
+    <!-- PLAYER                 -->
+    <!-- ====================== -->
+
+    <div id="playerContainer">
+
+        <button id="closePlayer">
+
+            ← Volver
+
+        </button>
+
+        <video
+
+            id="player"
+
+            controls
+
+            preload="metadata">
+
+        </video>
+
+    </div>
+
+
+
+    <!-- ====================== -->
+    <!-- JAVASCRIPT             -->
+    <!-- ====================== -->
+
+    <script src="{{ url_for('static', filename='js/api.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/router.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/hero.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/search.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/player.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/library.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/details.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+
+</html>
