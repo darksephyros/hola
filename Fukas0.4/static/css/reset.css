@@ -1,0 +1,130 @@
+/* ==========================
+   RESET GLOBAL
+   ========================== */
+
+
+*,
+*::before,
+*::after {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    font-size: 16px;
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    font-family: "Inter", Arial, sans-serif;
+
+    background: #101014;
+
+    color: white;
+
+    overflow-x: hidden;
+
+}
+
+
+img {
+
+    max-width: 100%;
+
+    display: block;
+
+}
+
+
+button,
+input {
+
+    font-family: inherit;
+
+}
+
+
+button {
+
+    border: none;
+
+    cursor: pointer;
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+ul,
+ol {
+
+    list-style: none;
+
+}
+
+
+/* Evita selección accidental en elementos de interfaz */
+
+button,
+.card,
+.poster {
+
+    user-select: none;
+
+}
+
+
+/* Scroll personalizado */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+    height: 8px;
+
+}
+
+
+::-webkit-scrollbar-track {
+
+    background: #101014;
+
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background: #3a3a42;
+
+    border-radius: 10px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #55555f;
+
+}

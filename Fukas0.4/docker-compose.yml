@@ -1,0 +1,48 @@
+services:
+
+  mysql:
+    image: mysql:8.4
+    container_name: fukasproject_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-cambia_esta_clave}
+      MYSQL_DATABASE: ${DB_NAME:-fukasproject}
+      MYSQL_USER: ${DB_USER:-fukas}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-cambia_esta_clave_tambien}
+    ports:
+      # Solo accesible desde el propio servidor (127.0.0.1), nunca
+      # expuesto directamente a internet.
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - fukas_mysql_data:/var/lib/mysql
+      - ./docs/schema_mysql.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+
+  phpmyadmin:
+    image: phpmyadmin:5
+    container_name: fukasproject_phpmyadmin
+    restart: unless-stopped
+    environment:
+      PMA_HOST: mysql
+      PMA_USER: ${DB_USER:-fukas}
+      PMA_PASSWORD: ${DB_PASSWORD:-cambia_esta_clave_tambien}
+    ports:
+      # También solo en localhost: para administrar la base de datos
+      # entra por SSH/VPN, no lo dejes accesible desde internet.
+      - "127.0.0.1:8081:80"
+    depends_on:
+      - mysql
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: fukasproject_cloudflared
+    restart: unless-stopped
+    command: tunnel --config /etc/cloudflared/config.yml run
+    volumes:
+      - ./cloudflared:/etc/cloudflared:ro
+    extra_hosts:
+      # Permite que el contenedor llegue a tu Flask corriendo
+      # en el mismo servidor (fuera de Docker), en Linux/Mac/Windows.
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  fukas_mysql_data:
