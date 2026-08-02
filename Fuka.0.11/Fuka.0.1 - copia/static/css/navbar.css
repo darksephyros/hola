@@ -1,0 +1,173 @@
+/* ==========================
+   NAVBAR
+   ========================== */
+
+#navbar {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: var(--navbar-height);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 40px;
+
+    z-index: 1000;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(16,16,20,0.95),
+        rgba(16,16,20,0.6)
+    );
+
+    backdrop-filter: blur(8px);
+
+}
+
+
+/* Logo */
+
+.logo {
+
+    font-size: 26px;
+
+    font-weight: 800;
+
+    color: var(--accent);
+
+    letter-spacing: -1px;
+
+}
+
+
+/* Navegación */
+
+#navbar nav {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+
+#navbar nav a {
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    transition: var(--transition-fast);
+
+}
+
+
+#navbar nav a:hover {
+
+    color: var(--text-main);
+
+}
+
+
+/* Zona derecha */
+
+.navbar-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+/* Buscador */
+
+#searchBox {
+
+    width: 220px;
+
+    padding: 10px 15px;
+
+    border-radius: var(--radius-md);
+
+    border: 1px solid transparent;
+
+    background: var(--bg-card);
+
+    color: var(--text-main);
+
+    outline: none;
+
+    transition: var(--transition-fast);
+
+}
+
+
+#searchBox:focus {
+
+    border-color: var(--accent);
+
+}
+
+
+/* Botones */
+
+.navbar-right button {
+
+    padding: 10px 15px;
+
+    border-radius: var(--radius-md);
+
+    background: var(--bg-card);
+
+    color: var(--text-main);
+
+    transition: var(--transition-fast);
+
+}
+
+
+.navbar-right button:hover {
+
+    background: var(--bg-hover);
+
+}
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    #navbar {
+
+        padding: 0 20px;
+
+    }
+
+
+    #navbar nav {
+
+        display: none;
+
+    }
+
+
+    #searchBox {
+
+        width: 150px;
+
+    }
+
+}

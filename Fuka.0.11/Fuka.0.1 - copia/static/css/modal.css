@@ -1,0 +1,207 @@
+/* ==========================
+   MODAL INFORMACIÓN VIDEO
+   ========================== */
+
+
+#modalBackground {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: rgba(0,0,0,0.75);
+
+    z-index: 2000;
+
+}
+
+
+#modalBackground.active {
+
+    display: flex;
+
+}
+
+
+/* Caja del modal */
+
+#modal {
+
+    width: 700px;
+
+    max-width: 90%;
+
+    background: var(--bg-secondary);
+
+    border-radius: var(--radius-lg);
+
+    padding: 30px;
+
+    position: relative;
+
+    box-shadow: var(--shadow-card);
+
+    animation: modalShow 0.3s ease;
+
+}
+
+
+/* Cerrar */
+
+#closeModal {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    background: var(--bg-card);
+
+    color: white;
+
+    font-size: 18px;
+
+}
+
+
+#closeModal:hover {
+
+    background: var(--bg-hover);
+
+}
+
+
+/* Contenido */
+
+#modalContent {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+
+.modal-poster {
+
+    width: 220px;
+
+    height: 320px;
+
+    object-fit: cover;
+
+    border-radius: var(--radius-md);
+
+}
+
+
+.modal-info {
+
+    flex: 1;
+
+}
+
+
+.modal-info h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.modal-info p {
+
+    color: var(--text-secondary);
+
+    line-height: 1.5;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* Botón reproducir */
+
+.modal-play {
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border-radius: var(--radius-md);
+
+    background: white;
+
+    color: black;
+
+    font-weight: 600;
+
+}
+
+
+.modal-play:hover {
+
+    opacity: 0.85;
+
+}
+
+
+/* Animación */
+
+@keyframes modalShow {
+
+    from {
+
+        transform: scale(0.9);
+
+        opacity: 0;
+
+    }
+
+
+    to {
+
+        transform: scale(1);
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* Responsive */
+
+@media(max-width:700px){
+
+    #modalContent {
+
+        flex-direction: column;
+
+    }
+
+
+    .modal-poster {
+
+        width: 150px;
+
+        height: 220px;
+
+    }
+
+}

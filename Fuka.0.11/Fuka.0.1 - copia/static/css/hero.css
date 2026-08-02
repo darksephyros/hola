@@ -1,0 +1,174 @@
+/* ==========================
+   HERO
+   ========================== */
+
+
+#hero {
+
+    height: 75vh;
+
+    min-height: 500px;
+
+    position: relative;
+
+    background:
+
+    linear-gradient(
+        to top,
+        var(--bg-main),
+        transparent 60%
+    ),
+
+    linear-gradient(
+        to right,
+        var(--bg-main),
+        transparent 70%
+    ),
+
+    url("/static/img/toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+/* Contenido */
+
+.hero-overlay {
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 60px;
+
+}
+
+
+.hero-info {
+
+    max-width: 600px;
+
+    margin-top: 80px;
+
+}
+
+
+.hero-info h1 {
+
+    font-size: 56px;
+
+    font-weight: 800;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero-info p {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    color: var(--text-secondary);
+
+    margin-bottom: 30px;
+
+}
+
+
+/* Botones */
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+
+.hero-buttons button {
+
+    padding: 14px 28px;
+
+    border-radius: var(--radius-md);
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: var(--transition-fast);
+
+}
+
+
+#playHero {
+
+    background: var(--text-main);
+
+    color: black;
+
+}
+
+
+#playHero:hover {
+
+    background: #ddd;
+
+}
+
+
+#infoHero {
+
+    background: rgba(255,255,255,0.2);
+
+    color: white;
+
+}
+
+
+#infoHero:hover {
+
+    background: rgba(255,255,255,0.35);
+
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    #hero {
+
+        height: 65vh;
+
+    }
+
+
+    .hero-overlay {
+
+        padding: 0 25px;
+
+    }
+
+
+    .hero-info h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .hero-info p {
+
+        font-size: 15px;
+
+    }
+
+}

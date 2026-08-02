@@ -1,0 +1,64 @@
+:root {
+
+    /* Colores */
+
+    --bg-main: #101014;
+
+    --bg-secondary: #18181d;
+
+    --bg-card: #24242b;
+
+    --bg-hover: #35353d;
+
+    --text-main: #ffffff;
+
+    --text-secondary: #bcbcbc;
+
+    --accent: #e50914;
+
+
+    /* Espaciado */
+
+    --space-xs: 5px;
+
+    --space-sm: 10px;
+
+    --space-md: 20px;
+
+    --space-lg: 40px;
+
+    --space-xl: 80px;
+
+
+    /* Bordes */
+
+    --radius-sm: 5px;
+
+    --radius-md: 10px;
+
+    --radius-lg: 18px;
+
+
+    /* Sombras */
+
+    --shadow-card:
+
+    0 10px 30px rgba(0,0,0,0.5);
+
+
+    /* Animaciones */
+
+    --transition-fast: 0.2s ease;
+
+    --transition-normal: 0.4s ease;
+
+
+    /* Tamaños */
+
+    --navbar-height: 70px;
+
+    --card-width: 180px;
+
+    --card-height: 260px;
+
+}
